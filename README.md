@@ -5,7 +5,10 @@ robot drops its four feet into the pod, the USB-C right-angle plug disappears
 into a channel underneath, and the cable leaves through the back. The robot
 keeps its slightly leaning, characterful stance while charging.
 
-![Render of the standing pod](images/pod_render.png)
+<p>
+  <img src="images/pod_render.png" alt="Render of the standing pod" width="380">
+  <img src="images/printed_pod.jpg" alt="Printed pod in orange PLA" width="380">
+</p>
 
 ## What you need
 

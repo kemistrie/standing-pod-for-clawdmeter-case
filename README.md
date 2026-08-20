@@ -1,4 +1,4 @@
-# Clawdmeter Standing Pod
+# Standing Pod for Clawdmeter Case
 
 A 3D-printable charging dock for the **Clawdmeter desk buddy** — the little
 robot drops its four feet into the pod, the USB-C right-angle plug disappears
